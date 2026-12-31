@@ -14,6 +14,10 @@ The modpack keeps multiplayer simple: join a server, check its rules, and play a
 Some public servers have their own rules for minimaps, entity radar, accurate block placement, overlays, Tweakeroo, schematics, or chat-related mods. Follow the rules of the server you are playing on.
 {% endhint %}
 
+## Friends
+
+Press `J` in-game to open **Friends**. You can see who's online, send and accept friend requests, and change your visibility.
+
 ## Opening a world to friends
 
 With [**e4mc**](https://modrinth.com/mod/e4mc), you can open a singleplayer world to friends without setting up a dedicated server or opening ports.
@@ -49,6 +53,10 @@ Renice³ uses these voice chat controls:
 </tr>
 </thead>
 <tbody><tr>
+<td>Open Voice Chat Menu</td>
+<td align="right"><code>V</code></td>
+</tr>
+<tr>
 <td>Push to Talk</td>
 <td align="right"><code>Mouse 5</code></td>
 </tr>
@@ -89,7 +97,7 @@ If you want distance-based voice again, leave the group and return to proximity 
 
 ## Chat improvements
 
-Several client-side chat improvements are included for a cleaner multiplayer experience.
+Two client-side mods improve chat:
 
 <table data-search="false">
 <thead>
@@ -99,10 +107,6 @@ Several client-side chat improvements are included for a cleaner multiplayer exp
 </tr>
 </thead>
 <tbody><tr>
-<td><strong><a href="https://modrinth.com/mod/no-chat-reports">No Chat Reports</a></strong></td>
-<td>Changes how chat reporting and message signing are handled on supported servers</td>
-</tr>
-<tr>
 <td><strong><a href="https://modrinth.com/mod/morechathistory">More Chat History</a></strong></td>
 <td>Keeps a larger chat history than vanilla</td>
 </tr>
@@ -161,7 +165,7 @@ Useful multiplayer features include:
 <td align="right"><code>.</code></td>
 </tr>
 <tr>
-<td>Open Minimap Settings</td>
+<td>Open World Map Settings</td>
 <td align="right"><code>]</code></td>
 </tr>
 <tr>

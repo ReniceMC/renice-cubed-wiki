@@ -21,7 +21,7 @@ icon: sliders
 </tr>
 <tr>
 <td><code>onboardAccessibility</code></td>
-<td align="right"><code>false</code></td>
+<td align="right"><code>true</code></td>
 <td align="right"><code>false</code></td>
 </tr>
 <tr>
@@ -78,7 +78,7 @@ icon: sliders
 </tr>
 <tr>
 <td><code>cutoutLeaves</code></td>
-<td align="right"><code>false</code> when using the <code>&quot;fast&quot;</code> preset</td>
+<td align="right"><code>true</code> with the <code>&quot;fancy&quot;</code> preset</td>
 <td align="right"><code>true</code></td>
 </tr>
 <tr>

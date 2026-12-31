@@ -48,7 +48,7 @@ Because of this, the modpack may have a specific but still convenient and practi
 <td align="right"><code>F8</code></td>
 </tr>
 <tr>
-<td>Open config</td>
+<td>Open inventory HUD settings</td>
 <td align="right"><code>O</code></td>
 </tr>
 <tr>
@@ -74,6 +74,10 @@ Because of this, the modpack may have a specific but still convenient and practi
 <tr>
 <td>Open quick actions</td>
 <td align="right"><code>F7</code></td>
+</tr>
+<tr>
+<td>Open Friends</td>
+<td align="right"><code>J</code></td>
 </tr>
 <tr>
 <td>Default zoom</td>
@@ -114,6 +118,10 @@ Because of this, the modpack may have a specific but still convenient and practi
 </tr>
 </thead>
 <tbody><tr>
+<td>Open voice chat menu</td>
+<td align="right"><code>V</code></td>
+</tr>
+<tr>
 <td>Push to Talk</td>
 <td align="right"><code>Mouse 5</code></td>
 </tr>
@@ -211,12 +219,12 @@ Because of this, the modpack may have a specific but still convenient and practi
 <td align="right"><code>M</code></td>
 </tr>
 <tr>
-<td>Xaero&#39;s Minimap</td>
-<td>Open settings</td>
+<td>Xaero&#39;s World Map</td>
+<td>Open world map settings</td>
 <td align="right"><code>]</code></td>
 </tr>
 <tr>
-<td>Xaero&#39;s Minimap</td>
+<td>Xaero&#39;s World Map</td>
 <td>Quick confirm</td>
 <td align="right"><code>Right Shift</code></td>
 </tr>
